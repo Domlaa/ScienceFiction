@@ -10,7 +10,7 @@ name: Deploy · GitHub Pages
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
 
 # 同一分支只保留最新一次部署，避免旧的构建覆盖新的
